@@ -1,0 +1,12 @@
+2026-12-01T10:00:00.101Z INFO requestId=ab12 incoming GET /orders/42
+2026-12-01T10:00:00.115Z DEBUG requestId=ab12 lookup order
+2026-12-01T10:00:00.201Z INFO requestId=cd34 incoming POST /orders
+2026-12-01T10:00:00.220Z WARN requestId=ab12 database connection pool saturated
+2026-12-01T10:00:00.320Z DEBUG requestId=cd34 validate payload
+2026-12-01T10:00:00.520Z ERROR requestId=ab12 query timeout after 400ms
+2026-12-01T10:00:00.531Z INFO requestId=ab12 response status=503
+2026-12-01T10:00:00.600Z INFO requestId=cd34 order persisted
+2026-12-01T10:00:00.612Z INFO requestId=cd34 response status=201
+2026-12-01T10:00:01.010Z INFO requestId=ef56 incoming GET /health
+2026-12-01T10:00:01.012Z INFO requestId=ef56 response status=200
+2026-12-01T10:00:02.000Z WARN requestId=gh78 retry scheduled
